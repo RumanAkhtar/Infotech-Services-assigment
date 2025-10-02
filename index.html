@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Professional resume writing services with ATS-optimized resumes, cover letters, LinkedIn profiles, and interview preparation." />
+  <title>Resume Services - Company</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ========================
+       Header / Navbar
+  ========================= -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top" aria-label="Main Navigation">
+      <div class="container">
+        <!-- Logo -->
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+          <img src="images/logo.png" alt="Company Logo" class="logo" height="40" />
+        </a>
+
+        <!-- Mobile Toggle -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menu Items -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+            <li class="nav-item"><a class="nav-link" href="#services">Our Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+            <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+            <li class="nav-item ms-lg-3">
+              <!-- Trigger modal -->
+              <button class="btn btn-quote" data-bs-toggle="modal" data-bs-target="#contactModal">
+                Get A Quote
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ========================
+       Contact Modal
+  ========================= -->
+  <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <!-- Modal Header -->
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold" id="contactModalLabel">Get in Touch</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+
+        <!-- Modal Body -->
+        <div class="modal-body">
+          <!-- Alert Placeholder -->
+          <div id="formAlert"></div>
+
+          <form id="contactForm" method="POST" action="backend/contact_process.php" novalidate>
+            <!-- Full Name -->
+            <div class="mb-3">
+              <label for="name" class="form-label fw-semibold">Full Name</label>
+              <input
+                type="text"
+                class="form-control"
+                id="name"
+                name="name"
+                placeholder="Enter your full name"
+                required />
+            </div>
+
+            <!-- Contact Number -->
+            <div class="mb-3">
+              <label for="contact" class="form-label fw-semibold">Contact Number</label>
+              <input
+                type="tel"
+                class="form-control"
+                id="contact"
+                name="contact"
+                placeholder="Enter your phone number"
+                pattern="[0-9]{10,15}"
+                required />
+              <small class="form-text text-muted">Enter digits only, min 10 characters</small>
+            </div>
+
+            <!-- Message -->
+            <div class="mb-3">
+              <label for="message" class="form-label fw-semibold">Message</label>
+              <textarea
+                class="form-control"
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Write your message..."
+                required></textarea>
+            </div>
+
+            <!-- Modal Footer -->
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+              <button type="submit" class="btn btn-danger">Send Message</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================
+       Main Content
+  ========================= -->
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section d-flex align-items-center">
+      <div class="container">
+        <div class="row align-items-center">
+          <!-- Left Content -->
+          <div class="col-md-6">
+            <h1>
+              Your Resume <span class="highlight">Deserves A Yes</span> <br />
+              Let’s Make It Happen
+            </h1>
+            <p class="hero-text">
+              If your resume isn’t getting responses, it’s time for an upgrade.<br />
+              Get an ATS-optimized resume crafted by HR experts to help you land more interviews.<br />
+              Our resumes are designed to get your foot in the door and place your name at the top of the shortlist.
+            </p>
+            <div class="mt-4 d-flex gap-3">
+              <a href="#packages" class="btn hero-btn-outline">Resume Packages</a>
+              <a href="#contact" class="btn hero-btn">Contact Us</a>
+            </div>
+          </div>
+
+          <!-- Right Content -->
+          <div class="col-md-6 text-center position-relative hero-image-wrapper">
+            <img src="images/male-students.jpg" alt="Student holding resume in hand" class="hero-img img-fluid" />
+
+            <!-- Rating Badge -->
+            <div class="rating-badge">
+              <h4 class="mb-0">4.9 <span class="stars">★★★★★</span></h4>
+              <small>Instructor Rating</small>
+            </div>
+
+            <!-- Resume Created Badge -->
+            <div class="resume-badge">
+              <h5 class="mb-0"><i class="fa fa-graduation-cap"></i> 260+</h5>
+              <small>Online Resumes Created</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- What You Get Section -->
+    <section id="services" class="what-you-get py-5">
+      <div class="container">
+        <!-- Section Title -->
+        <div class="text-center mb-5">
+          <span class="section-badge">What You Get</span>
+          <h3 class="mt-3 fw-bold">
+            You’re Not Just Another Applicant And Your Resume Shouldn’t Look Like One
+          </h3>
+        </div>
+
+        <!-- Feature Cards -->
+        <div class="row g-4">
+          <div class="col-md-3">
+            <div class="card feature-card h-100 text-center p-3">
+              <img src="images/ats.png" class="card-icon mx-auto mb-3" alt="ATS optimized resume icon" />
+              <h5>A Resume That Passes ATS Filters</h5>
+              <p>Get a professionally written, keyword-optimized resume that lands in recruiter inboxes—not rejection piles.</p>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="card feature-card h-100 text-center p-3">
+              <img src="images/cover-letter.png" class="card-icon mx-auto mb-3" alt="Cover letter icon" />
+              <h5>A Cover Letter That Gets Read</h5>
+              <p>Stand out with a cover letter that speaks directly to the role and reflects your strengths.</p>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="card feature-card h-100 text-center p-3">
+              <img src="images/linkedin.png" class="card-icon mx-auto mb-3" alt="LinkedIn icon" />
+              <h5>A LinkedIn Profile That Works For You</h5>
+              <p>Attract the right eyes, start conversations, and show up in recruiter searches.</p>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="card feature-card h-100 text-center p-3">
+              <img src="images/interview.png" class="card-icon mx-auto mb-3" alt="Interview preparation icon" />
+              <h5>Interview Confidence</h5>
+              <p>Interview preparation with real HR professionals so you speak clearly, confidently, and convincingly.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================
+       Bootstrap + Main JS
+  ========================= -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
